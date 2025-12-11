@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zelky Zyhndy Imbuido — Resume</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="index.html" class="logo">ZZI</a>
+                <button class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span class="hamburger"></span>
+                </button>
+                <ul class="nav-list">
+                    <li><a href="index.html#home" class="nav-link">Home</a></li>
+                    <li><a href="index.html#about" class="nav-link">About</a></li>
+                    <li><a href="index.html#skills" class="nav-link">Skills</a></li>
+                    <li><a href="index.html#projects" class="nav-link">Projects</a></li>
+                    <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                    <li><a href="resume.html" class="nav-link btn btn-outline">Resume</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" style="padding-top:8rem; padding-bottom:4rem;">
+        <section class="about-section" style="background: white; padding:2rem; border-radius:12px; box-shadow: var(--shadow-sm);">
+            <div style="display:flex; justify-content:space-between; gap:2rem; flex-wrap:wrap; align-items:flex-start;">
+                <div style="flex:1; min-width:260px;">
+                    <div style="display:flex; align-items:center; gap:1rem;">
+                        <div class="image-frame resume-photo">
+                            <img src="images/zelky.jpg" alt="Zelky Zyhndy Imbuido profile photo" class="profile-photo">
+                        </div>
+                        <div>
+                            <h1 style="margin-bottom:0.2rem;">Zelky Zyhndy Imbuido</h1>
+                            <p style="margin-top:0; color:var(--primary-color); font-weight:600;">Aspiring Web Developer</p>
+                        </div>
+                    </div>
+                    
+                    <div style="margin-top:1rem; color:var(--gray-color);">
+                        <p><i class="fas fa-envelope"></i> imbuidozr.759.stud@cdd.edu.ph</p>
+                        <p><i class="fas fa-phone"></i> +63 9695270247</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Pangasinan, PH</p>
+                    </div>
+                    <div style="margin-top:1rem;">
+                        <button id="downloadPdfBtn" class="btn btn-primary" type="button">Download PDF</button>
+                        <a href="index.html" class="btn btn-outline" style="margin-left:0.5rem;">Back to Portfolio</a>
+                    </div>
+                </div>
+
+                <div style="flex:1.4; min-width:300px;">
+                    <h2 class="section-title" style="text-align:left;">Professional Summary</h2>
+                    <p style="color:var(--gray-color);">Passionate web development student with a solid foundation in front-end technologies, responsive design, and accessibility. Experienced in building responsive, maintainable web applications and eager to contribute to real-world projects and internships.</p>
+
+                    <h2 class="section-title" style="text-align:left; margin-top:1.5rem;">Experience</h2>
+                    <div>
+                        <h3 style="margin-bottom:0.2rem;">Web Developer Intern — Example Company</h3>
+                        <p style="margin-top:0; color:var(--gray-color); font-style:italic;">Jun 2024 — Aug 2024</p>
+                        <ul style="color:var(--gray-color); margin-top:0.5rem;">
+                            <li>Built responsive UI components using HTML, CSS, and JavaScript.</li>
+                            <li>Improved site accessibility by implementing semantic markup and ARIA attributes.</li>
+                            <li>Worked in a team using Git for version control and participated in code reviews.</li>
+                        </ul>
+                    </div>
+
+                    <h2 class="section-title" style="text-align:left; margin-top:1.5rem;">Education</h2>
+                    <p style="color:var(--gray-color);">B.S. in Information Technology (2022-Present) — Universidad de Dagupan</p>
+                     <p style="color:var(--gray-color);">Science, Technology, Engineering, Mathematics (2020-2022) — San Fabian National High School</p>
+
+                    <h2 class="section-title" style="text-align:left; margin-top:1.5rem;">Skills</h2>
+                    <div class="skills-tags">
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">Responsive Design</span>
+                        <span class="skill-tag">Git & GitHub</span>
+                        <span class="skill-tag">Accessibility</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">ZZI</div>
+                <p class="footer-text">Designed & developed by Zelky Zyhndy Imbuido © <span id="currentYear"></span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+    <script>
+        // Trigger print dialog for user to save as PDF (print styles set to A4)
+        (function(){
+            var btn = document.getElementById('downloadPdfBtn');
+            if(btn){
+                btn.addEventListener('click', function(){
+                    window.print();
+                });
+            }
+        })();
+    </script>
+</body>
+</html>
